@@ -25,13 +25,7 @@ My Work Screams   :: minimal, fast, intentional
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,supabase,figma,ps" />
-</p>
-
-```bash
-status  :: learning DSA | advanced python | DBMS
-focus   :: problem solving | UI systems | open source
-signal  :: consistency > noise
-``` 
+</p> 
 
 ## DSA.Panel 💻
 
